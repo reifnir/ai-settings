@@ -30,6 +30,7 @@ link() {
 }
 
 link "$REPO/claude/CLAUDE.md" "$CLAUDE_DIR/CLAUDE.md"
+link "$REPO/claude/statusline-command.sh" "$CLAUDE_DIR/statusline-command.sh"
 
 for skill in "$REPO"/claude/skills/*/; do
   skill="${skill%/}"

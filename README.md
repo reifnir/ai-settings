@@ -8,13 +8,20 @@ It is initially for use with Claude, but I expect to use it with others.
 
 ```
 claude/
-  CLAUDE.md          global instructions, linked to ~/.claude/CLAUDE.md
-  skills/<name>/     personal skills, each linked to ~/.claude/skills/<name>
-  mcp-servers.json   MCP servers, registered at user scope
-install.sh           creates the links and registers the MCP servers
+  CLAUDE.md              global instructions, linked to ~/.claude/CLAUDE.md
+  skills/<name>/         personal skills, each linked to ~/.claude/skills/<name>
+  mcp-servers.json       MCP servers, registered at user scope
+  statusline-command.sh  status line script, linked to ~/.claude/statusline-command.sh
+install.sh               creates the links and registers the MCP servers
 ```
 
-`~/.claude/settings.json` is deliberately not synced.
+`~/.claude/settings.json` is deliberately not synced. To use the status line, point `statusLine` at the linked script in each machine's own settings:
+
+```json
+"statusLine": { "type": "command", "command": "bash ~/.claude/statusline-command.sh" }
+```
+
+The script needs `jq` and `bc`.
 
 ## Setup on a new computer
 

@@ -1,0 +1,15 @@
+{
+  "terraform": {
+    "type": "stdio",
+    "command": "docker",
+    "args": [
+      "run",
+      "-i",
+      "--rm",
+      "--pull",
+      "always",
+      "hashicorp/terraform-mcp-server:latest"
+    ],
+    "env": {}
+  }
+}

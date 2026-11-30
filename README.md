@@ -12,6 +12,7 @@ claude/
   skills/<name>/         personal skills, each linked to ~/.claude/skills/<name>
   mcp-servers.json       MCP servers, registered at user scope
   statusline-command.sh  status line script, linked to ~/.claude/statusline-command.sh
+CLAUDE.md                instructions for working on this repo
 install.sh               creates the links and registers the MCP servers
 ```
 
